@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mara Sucos - Sucos Naturais Premium</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="assets/logos/logo-mara-sucos.png" alt="Mara Sucos" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero-section">
+        <div id="carouselHero" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active slide-1">
+                    <div class="container d-flex align-items-center justify-content-center min-vh-100">
+                        <div class="hero-content text-center">
+                            <div class="hero-badge mb-3">🥬 Detox & Saúde</div>
+                            <h1 class="hero-title display-3 fw-bold mb-4">Sabor Natural<br>em Cada Gota</h1>
+                            <p class="hero-subtitle lead mb-5">Sucos premium feitos com frutas selecionadas, sem conservantes ou aditivos artificiais.</p>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <a href="#produtos" class="btn btn-primary btn-lg">Ver Cardápio</a>
+                                <a href="https://wa.me/5585921047580?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" class="btn btn-outline-primary btn-lg" target="_blank">Fazer Pedido</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item slide-2">
+                    <div class="container d-flex align-items-center justify-content-center min-vh-100">
+                        <div class="hero-content text-center">
+                            <div class="hero-badge mb-3">🍊 Energia & Vitaminas</div>
+                            <h1 class="hero-title display-3 fw-bold mb-4">100% Natural<br>Sem Segredos</h1>
+                            <p class="hero-subtitle lead mb-5">Ingredientes selecionados com cuidado, preparados com amor para sua saúde.</p>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <a href="#produtos" class="btn btn-primary btn-lg">Conhecer Produtos</a>
+                                <a href="https://wa.me/5585921047580?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" class="btn btn-outline-primary btn-lg" target="_blank">Pedir Agora</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item slide-3">
+                    <div class="container d-flex align-items-center justify-content-center min-vh-100">
+                        <div class="hero-content text-center">
+                            <div class="hero-badge mb-3">🍹 Sabor Premium</div>
+                            <h1 class="hero-title display-3 fw-bold mb-4">Qualidade<br>que Você Merece</h1>
+                            <p class="hero-subtitle lead mb-5">Cada suco é preparado com os melhores ingredientes para o seu bem-estar.</p>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <a href="#sobre" class="btn btn-primary btn-lg">Sobre a Mara</a>
+                                <a href="https://wa.me/5585921047580?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" class="btn btn-outline-primary btn-lg" target="_blank">Entre em Contato</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev" aria-label="Anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next" aria-label="Próximo">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators custom-indicators">
+                <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-4 fw-bold mb-2">Nossos Sucos</h2>
+                <p class="section-subtitle lead text-muted">Sabores únicos para todos os momentos</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Produto 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card produto-card green h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="produto-icon mb-3">🥬</div>
+                            <h3 class="card-title fw-bold mb-2">Green Detox</h3>
+                            <p class="card-text text-muted mb-3">Couve, maçã verde, gengibre e limão. Energizante e desintoxicante.</p>
+                            <div class="produto-info bg-white rounded p-2 mb-3">
+                                <small class="text-muted">300ml • 500ml • 1L</small>
+                            </div>
+                            <button class="btn btn-sm btn-primary w-100">Pedir Agora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card produto-card orange h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="produto-icon mb-3">🍊</div>
+                            <h3 class="card-title fw-bold mb-2">Orange Vitality</h3>
+                            <p class="card-text text-muted mb-3">Laranja, cenoura e açafrão. Rico em vitamina C e antioxidantes.</p>
+                            <div class="produto-info bg-white rounded p-2 mb-3">
+                                <small class="text-muted">300ml • 500ml • 1L</small>
+                            </div>
+                            <button class="btn btn-sm btn-primary w-100">Pedir Agora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card produto-card green h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="produto-icon mb-3">🍃</div>
+                            <h3 class="card-title fw-bold mb-2">Tropical Green</h3>
+                            <p class="card-text text-muted mb-3">Abacaxi, hortelã, espinafre e água de coco. Refrescante e nutritivo.</p>
+                            <div class="produto-info bg-white rounded p-2 mb-3">
+                                <small class="text-muted">300ml • 500ml • 1L</small>
+                            </div>
+                            <button class="btn btn-sm btn-primary w-100">Pedir Agora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card produto-card orange h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="produto-icon mb-3">🥕</div>
+                            <h3 class="card-title fw-bold mb-2">Sunset Blend</h3>
+                            <p class="card-text text-muted mb-3">Manga, cenoura, laranja e gengibre. Doce e revigorante.</p>
+                            <div class="produto-info bg-white rounded p-2 mb-3">
+                                <small class="text-muted">300ml • 500ml • 1L</small>
+                            </div>
+                            <button class="btn btn-sm btn-primary w-100">Pedir Agora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h2 class="section-title display-4 fw-bold mb-4">Qualidade que<br>Você Pode Sentir</h2>
+                    <p class="lead text-muted mb-4">Na Mara Sucos, cada produto é cuidadosamente preparado com ingredientes frescos e naturais. Acreditamos que a saúde começa com escolhas conscientes.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><strong>✓ 100% Natural e Fresco</strong></li>
+                        <li class="mb-3"><strong>✓ Sem Conservantes</strong></li>
+                        <li class="mb-3"><strong>✓ Ingredientes Orgânicos</strong></li>
+                        <li class="mb-3"><strong>✓ Embalagem Sustentável</strong></li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="about-image p-5 rounded">
+                        <span style="font-size: 12rem;">🍹</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-4 fw-bold mb-2">Entre em Contato</h2>
+                <p class="section-subtitle lead text-muted">Estamos prontos para atender você</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <div class="mb-3" style="font-size: 2.5rem;">📍</div>
+                            <h5 class="card-title fw-bold">Localização</h5>
+                            <p class="card-text text-muted">Fortaleza, CE</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <div class="mb-3" style="font-size: 2.5rem;">⏰</div>
+                            <h5 class="card-title fw-bold">Horário</h5>
+                            <p class="card-text text-muted">Seg - Sex: 8h às 18h<br>Sáb: 9h às 14h</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <div class="mb-3" style="font-size: 2.5rem;">📱</div>
+                            <h5 class="card-title fw-bold">WhatsApp</h5>
+                            <p class="card-text text-muted">+55 85 9210-4758</p>
+                            <a href="https://wa.me/5585921047580?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" class="btn btn-sm btn-success" target="_blank">Conversar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <img src="assets/logos/logo-mara-sucos.png" alt="Mara Sucos" height="50" class="mb-3">
+                    <p class="text-muted">Sucos naturais premium para uma vida mais saudável.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Links Rápidos</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none text-muted">Início</a></li>
+                        <li class="mb-2"><a href="#produtos" class="text-decoration-none text-muted">Produtos</a></li>
+                        <li class="mb-2"><a href="#sobre" class="text-decoration-none text-muted">Sobre</a></li>
+                        <li class="mb-2"><a href="#contato" class="text-decoration-none text-muted">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Redes Sociais</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-decoration-none text-muted fs-5">📷 Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted small">
+                <p>&copy; 2024 Mara Sucos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5585921047580?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contato via WhatsApp">
+        <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" style="width: 30px; height: 30px;">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.411zm-8.475 18.298c-1.777 0-3.52-.477-5.037-1.378l-.361-.214-3.743.979.998-3.626-.235-.374c-.99-1.568-1.513-3.382-1.513-5.26.003-5.45 4.457-9.884 9.935-9.884 2.653 0 5.145 1.033 7.021 2.906 1.875 1.873 2.909 4.362 2.908 7.011-.003 5.45-4.458 9.884-9.938 9.884z"/>
+        </svg>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
